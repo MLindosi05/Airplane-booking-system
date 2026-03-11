@@ -1,0 +1,51 @@
+mName: Jacob
+Surname: Zuma
+Class: C
+Date: 2024-06-06
+Destination: Joburg
+Name: Jacob
+Surname: Zuma
+Class: A
+Date: 2024-05-12
+Destination: Durban
+Name: Oscar
+Surname: Tister
+Class: A
+Date: 2024-08-07
+Destination: Pietermaritzburg
+Name: Roddli
+Surname: Zulu
+Class: B
+Date: 2024-04-24
+Destination: Bloemfontein
+
+Name: Oscar
+Surname: Tister
+Class: B
+Date: 2024-06-18
+Destination: Polokwane
+
+Name: Roddli
+Surname: Zulu
+Class: A
+Date: 2024-06-12
+Destination: Limpopo
+
+Name: Carti
+Surname: Black
+Class: A
+Date: 2024-10-10
+Destination: Johannesburg
+
+Name: Gugu
+Surname: Zondi
+Class: C
+Date: 2024-06-06
+Destination: Gqeberha
+
+Name: Donald
+Surname: Zwane
+Class: B
+Date: 2003-01-12
+Destination: Jhb
+
